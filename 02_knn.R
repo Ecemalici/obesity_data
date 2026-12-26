@@ -1,7 +1,7 @@
 #-----Section 01-------------------------------------------
 
 #Before model testing and training,
-#follow the QDA script of "u2550212_DS7003_CW_DataExploratory.R"
+#run "01_explore_and_prepare.R"
 
 #-----Section 02-------------------------------------------
 # Training a model on the data

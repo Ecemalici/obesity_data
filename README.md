@@ -4,9 +4,9 @@ MSc coursework in R. The dataset has 2,111 people from Mexico, Peru and Colombia
 
 | Script | Content |
 |---|---|
-| [`u2550212_DS7003_CW_QDA.R`](u2550212_DS7003_CW_QDA.R) | Cleaning, exploration, train/test split (run this first) |
-| [`u2550212_DS7003_CW_KNN.R`](u2550212_DS7003_CW_KNN.R) | k-nearest neighbours with k = 1, 6 and 10, compared by accuracy, kappa and F1 |
-| [`u2550212_DS7003_CW_RegressionTree.R`](u2550212_DS7003_CW_RegressionTree.R) | Decision trees with pruning |
+| [`01_explore_and_prepare.R`](01_explore_and_prepare.R) | Cleaning, exploration, train/test split (run this first) |
+| [`02_knn.R`](02_knn.R) | k-nearest neighbours with k = 1, 6 and 10, compared by accuracy, kappa and F1 |
+| [`03_decision_tree.R`](03_decision_tree.R) | Decision trees with pruning |
 
 Height and weight are among the inputs, and they largely define the weight category, so accuracy should be read with that in mind.
 
